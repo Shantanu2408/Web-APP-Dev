@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SHANTANU SINGH | Industry Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.95);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      color: #38bdf8;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #f8fafc;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* SECTIONS */
+    section {
+      min-height: 100vh;
+      padding: 120px 10%;
+      display: none;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* HOME */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #cbd5f5;
+    }
+
+    .hero-box {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 30px;
+      box-shadow: 0 20px 40px rgba(56,189,248,0.4);
+    }
+
+    /* ABOUT */
+    .about h2,
+    .services h2,
+    .contact h2 {
+      font-size: 40px;
+      color: #38bdf8;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #e2e8f0;
+    }
+
+    /* SERVICES */
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .service-card {
+      background: #020617;
+      padding: 30px;
+      border-radius: 15px;
+      transition: 0.3s;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(56,189,248,0.3);
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    /* CONTACT */
+    .contact-info {
+      margin-top: 30px;
+      font-size: 18px;
+      line-height: 2;
+    }
+
+    .contact-info a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 768px) {
+      header {
+        padding: 15px 20px;
+      }
+      .hero-text h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SHANTANU SINGH</h1>
+  <nav>
+    <a href="#" onclick="showSection('home')">Home</a>
+    <a href="#" onclick="showSection('about')">About</a>
+    <a href="#" onclick="showSection('services')">Services</a>
+    <a href="#" onclick="showSection('contact')">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <div class="hero">
+    <div class="hero-text">
+      <h2>Innovating the Future</h2>
+      <p>
+        SHANTANU SINGH is a next-generation industry solutions company delivering
+        technology, automation, cloud, and digital transformation services
+        across multiple global sectors.
+      </p>
+    </div>
+
+    <div class="hero-box">
+      <h3>🚀 Enterprise | Cloud | Automation</h3>
+      <p>Trusted by modern businesses worldwide</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>
+    SHANTANU SINGH is built on innovation, trust, and performance.
+    We empower organizations across IT, Manufacturing, Finance,
+    Healthcare, and E-commerce industries.
+    <br><br>
+    Our mission is to design scalable, secure, and future-ready solutions
+    that drive measurable business outcomes.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="service-card">
+      <h3>Cloud Solutions</h3>
+      <p>Azure, AWS, Hybrid Cloud, DevOps & Automation</p>
+    </div>
+    <div class="service-card">
+      <h3>Enterprise Applications</h3>
+      <p>Scalable web apps, APIs, and system integration</p>
+    </div>
+    <div class="service-card">
+      <h3>Digital Transformation</h3>
+      <p>Modern UI/UX, process automation & analytics</p>
+    </div>
+    <div class="service-card">
+      <h3>Security & Compliance</h3>
+      <p>Cloud security, identity, and governance</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-info">
+    📧 Email: <a href="mailto:contact@SHANTANU SINGH.com">contact@SHANTANU SINGH.com</a><br>
+    📞 Phone: +91-XXXXXXXXXX<br>
+    📍 Location: Global Presence<br><br>
+
+    🌐 Social Media:<br>
+    <a href="#">Instagram</a> | 
+    <a href="#">Facebook</a> | 
+    <a href="#">WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 SHANTANU SINGH. All Rights Reserved.
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    document.querySelectorAll('section').forEach(sec => {
+      sec.classList.remove('active');
+    });
+    document.getElementById(sectionId).classList.add('active');
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
